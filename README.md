@@ -130,7 +130,7 @@
   <a href="https://linkedin.com/in/ketan-kumbhar-448785341">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
   </a>
-  <a href="https://ketankumbhar.wordpress.com/">
+  <a href="https://ketanxpro.github.io/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=wordpress" />
   </a>
   <a href="mailto:ketankumbhar0308@gmail.com">
