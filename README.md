@@ -1,35 +1,51 @@
+
 <h1 align="center">
-Hi 👋, I'm Ketan Kumbhar
+  Hi 👋, I'm Ketan Kumbhar
 </h1>
 
-
 <h3 align="center">
-💻 Full Stack Development | 🛡️ SOC Monitoring | 📊 SQL & Power BI | 🐍 Python Developer
+  🛡️ Cybersecurity Student | SOC Analyst | Blue Team Enthusiast
 </h3>
 
-
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=900&lines=Web+Development;Cybersecurity+Enthusiast;Data+Analytics;Building+Real-World+Projects" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=850&lines=SOC+Monitoring+%26+Threat+Detection;Security+Operations+%7C+Blue+Team;Splunk+%7C+Sysmon+%7C+Windows+Logs;Learning+by+Building+Real-World+Labs" alt="Typing SVG" />
 </p>
 
 ---
 
 ## 🌟 About Me
 
-* 🎓 Final Year B.Tech Information Technology Student
-* 💻 Passionate about Full Stack Web Development
-* 🛡️ Learning Cybersecurity & SOC Operations
-* 📊 Building SQL & Power BI Data Analytics Projects
-* 🚀 Currently exploring React, Node.js & Splunk
-* 🏆 Solved 20+ LeetCode problems
-* 🎯 Goal: Become a Full Stack Developer with Cybersecurity expertise
+- 🎓 Final-year B.Tech Information Technology student at DY Patil University, Pune.
+- 🛡️ Focused on Cybersecurity, SOC Operations and Blue Teaming.
+- 💻 Hands-on experience with Splunk, Sysmon and Windows Event Logs.
+- 🔍 Interested in Threat Detection, Security Monitoring and Incident Response.
+- 🏢 Completed a SOC Analyst L1 internship at Cybugs Solutions.
+- 🚩 Actively learning through TryHackMe, CyberDefenders and LetsDefend.
+- 🏆 TryHackMe: Top 1% globally.
+- 🚀 Building practical cybersecurity labs and investigation projects.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technical Skills
+
+**Security & Monitoring**
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,cpp,mysql,git,github,vscode,linux" />
+  <img src="https://skillicons.dev/icons?i=linux,bash,python" />
+</p>
+
+- SIEM: Splunk Enterprise
+- Endpoint Monitoring: Sysmon
+- Windows Event Log Analysis
+- Network Analysis: Wireshark
+- Threat Detection & Log Analysis
+- MITRE ATT&CK Framework
+- Incident Investigation
+
+**Programming & Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,html,css,js,react,nodejs,mysql,git,github,vscode" />
 </p>
 
 ---
@@ -37,27 +53,68 @@ Hi 👋, I'm Ketan Kumbhar
 ## 🚀 Featured Projects
 
 ### 🛡️ SOC Monitoring & Threat Detection Lab
+- Splunk Enterprise SIEM
+- Windows Event Logs & Sysmon
+- Security Event Monitoring
+- Threat Detection and Analysis
 
-* Splunk Enterprise
-* Sysmon
-* Windows Event Logs
-* MITRE ATT&CK Mapping
+### 🔍 Windows Security Incident Investigation
+- Windows Security Event Analysis
+- Process Creation Monitoring (Event ID 4688)
+- Splunk Log Investigation
+- Incident Documentation
 
 ### 📊 Travel Booking Analytics Dashboard
+- MySQL & SQL
+- Power BI
+- Data Analysis and Visualization
 
-* MySQL
-* SQL
-* Power BI
-* Data Cleaning & Visualization
-
-### 🏏 Cricket Match Management System
-
-* HTML
-* CSS
-* JavaScript
+### 🐧 Linux Server Provisioning & Automation
+- Ubuntu Server
+- Linux Administration
+- Bash Scripting
+- VirtualBox
 
 ---
 
+## 🏆 TryHackMe Journey
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TryHackMe-Top%201%25-red?style=for-the-badge&logo=tryhackme&logoColor=white" />
+</p>
+
+<p align="center">
+  <b>Learning. Practicing. Improving. Every single day.</b>
+</p>
+
+- 🌍 Global Rank: ~18,000
+- 🏅 Badges: 40+
+- 🧪 Rooms & Labs: 200+
+- ⭐ Points: 30,000+
+
+---
+
+## 📜 Certifications
+
+- Cisco – Introduction to Cybersecurity
+- Skill India – Cybersecurity Fundamentals
+- Deloitte – Data Analytics Job Simulation
+
+---
+
+## 📌 Currently Learning
+
+```text
+✔ Security Operations & SIEM Monitoring
+✔ Network Traffic Analysis with Wireshark
+✔ Windows Security Event Investigation
+✔ Threat Hunting & MITRE ATT&CK
+✔ Detection Engineering
+✔ Practical Blue Team Labs
+```
+
+
+---
 
 ## 🐍 Contribution Snake
 
@@ -67,48 +124,24 @@ Hi 👋, I'm Ketan Kumbhar
 
 ---
 
-## 📜 Certifications
-
-* Cisco – Introduction to Cybersecurity
-* Skill India – Cybersecurity Fundamentals
-* Deloitte – Data Analytics Job Simulation
-
----
-
-## 📌 Current Focus
-
-```text
-✔ Building Full Stack Applications with React & Node.js
-✔ Strengthening SQL & Power BI Skills
-✔ Developing SOC Monitoring & Threat Detection Projects
-✔ Solving DSA Problems on LeetCode
-✔ Seeking Software Development & Cybersecurity Internships
-```
-
----
-
-## ⚡ Fun Fact
-
-```text
-My best debugging partner? Google, Stack Overflow, and a cup of coffee ☕.
-```
-
----
-
 ## 📫 Connect With Me
 
-* 💼 LinkedIn: https://linkedin.com/in/ketan-kumbhar-448785341
-* 🌐 Portfolio: https://ketankumbhar.wordpress.com/
-* 📧 Email: **[ketankumbhar0308@gmail.com](mailto:ketankumbhar0308@gmail.com)**
-
----
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ketanXpro&label=Profile%20Views&color=0e75b6&style=flat" />
+  <a href="https://linkedin.com/in/ketan-kumbhar-448785341">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://ketankumbhar.wordpress.com/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-black?style=for-the-badge&logo=wordpress" />
+  </a>
+  <a href="mailto:ketankumbhar0308@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
 </p>
 
 ---
 
-<h3 align="center">
-⭐ Thanks for visiting! Let's connect and build something awesome together. 🚀
-</h3>
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+  <br/>
+  <b>Always Learning. Always Investigating. Always Improving. 🛡️</b>
+</p>
